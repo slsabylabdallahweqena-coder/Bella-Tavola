@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BELLA TAVOLA | Italian Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Sans+KR:wght@100..900&family=Playwrite+AU+SA+Guides&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="index3.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            BELLA <span>TAVOLA</span>
+            <small>ITALIAN RESTAURANT</small>
+        </a>
+
+        <div class="header-right">
+            <span class="language">EN | AR</span>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+    </header>
+
+    <!-- RADIAL NAVIGATION -->
+    <nav class="radial-menu">
+        <a href="#home" class="nav-link link-home">Home</a>
+        <a href="#menu" class="nav-link link-menu">Menu</a>
+        <a href="#about" class="nav-link link-about">About</a>
+        <a href="#food" class="nav-link link-food">Food</a>
+        <a href="#gallery" class="nav-link link-gallery">Gallery</a>
+        <a href="#contact" class="nav-link link-contact">Contact</a>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+
+        <div class="slider">
+
+            <div class="slide active" style="background-image: url(./photo1.avif);">
+                <div class="hero-content">
+                    <p class="small-title">A TASTE OF ITALY</p>
+                    <h1>Where Every Bite<br> Tells a Story.</h1>
+                    <p>Discover the authentic taste of Italian cuisine.</p>
+                    <a href="#menu" class="main-btn">EXPLORE OUR MENU</a>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: url(./photo2.avif);">
+                <div class="hero-content">
+                    <p class="small-title">MADE WITH PASSION</p>
+                    <h1>Fresh Ingredients.<br>Unforgettable Taste.</h1>
+                    <p>Every dish is prepared with love and tradition.</p>
+                    <a href="#menu" class="main-btn">DISCOVER MORE</a>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: url(./photo3.avif);">
+                <div class="hero-content">
+                    <p class="small-title">WELCOME TO BELLA TAVOLA</p>
+                    <h1>Experience The<br>Italian Way.</h1>
+                    <p>A beautiful place for beautiful moments.</p>
+                    <a href="#about" class="main-btn">OUR STORY</a>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="slider-arrow prev" aria-label="Previous slide">&#10094;</button>
+        <button class="slider-arrow next" aria-label="Next slide">&#10095;</button>
+
+        <div class="slider-bottom">
+            <div class="slider-dots">
+                <button class="dot active" aria-label="Slide 1"></button>
+                <button class="dot" aria-label="Slide 2"></button>
+                <button class="dot" aria-label="Slide 3"></button>
+            </div>
+
+            <span class="slide-number">
+                <span id="current-slide">01</span> / 03
+            </span>
+        </div>
+
+        <div class="scroll-note">SCROLL TO DISCOVER</div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="section menu-section" id="menu">
+        <div class="section-heading">
+            <p class="small-title">OUR SPECIALTIES</p>
+            <h2>Discover Our Menu</h2>
+            <p>Traditional Italian flavors, prepared with fresh ingredients.</p>
+        </div>
+
+        <div class="menu-grid">
+
+            <article class="menu-card">
+                <img src="./photo4.avif" alt="Italian pasta">
+                <div class="card-info">
+                    <span>01</span>
+                    <h3>Italian Pasta</h3>
+                    <p>Delicious pasta with rich Italian sauces.</p>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="./photo5.avif" alt="Italian pizza">
+                <div class="card-info">
+                    <span>02</span>
+                    <h3>Classic Pizza</h3>
+                    <p>Freshly baked pizza with authentic flavors.</p>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="./photo6.avif" alt="Italian salad">
+                <div class="card-info">
+                    <span>03</span>
+                    <h3>Fresh Salads</h3>
+                    <p>Fresh vegetables and delightful combinations.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+        <div class="about-image">
+            <img src="./photo7.avif" alt="Restaurant dining table">
+        </div>
+
+        <div class="about-content">
+            <p class="small-title">OUR STORY</p>
+            <h2>More Than Just<br>A Restaurant.</h2>
+            <p>
+                At Bella Tavola, we believe that food brings people together.
+                Inspired by Italian traditions, we create memorable dining
+                experiences with delicious dishes, fresh ingredients, and
+                warm hospitality.
+            </p>
+            <a href="#contact" class="text-link">VISIT US &rarr;</a>
+        </div>
+    </section>
+
+    <!-- FOOD SECTION -->
+    <section class="section food-section" id="food">
+        <div class="section-heading">
+            <p class="small-title">MADE WITH LOVE</p>
+            <h2>Our Food Philosophy</h2>
+            <p>Simple ingredients. Beautiful flavors. Italian tradition.</p>
+        </div>
+
+        <div class="food-grid">
+            <div class="food-item">
+                <div class="food-icon">✦</div>
+                <h3>Fresh Ingredients</h3>
+                <p>We choose fresh ingredients to create quality dishes.</p>
+            </div>
+
+            <div class="food-item">
+                <div class="food-icon">✧</div>
+                <h3>Authentic Recipes</h3>
+                <p>Inspired by the heart and soul of Italian cooking.</p>
+            </div>
+
+            <div class="food-item">
+                <div class="food-icon">❋</div>
+                <h3>Made With Care</h3>
+                <p>Every plate is prepared with attention and passion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+            <p class="small-title">A VISUAL TASTE</p>
+            <h2>Our Gallery</h2>
+            <p>A little look inside the world of Bella Tavola.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="./photo8.avif" alt="Restaurant food">
+            <img src="./photo4.avif" alt="Pasta dish">
+            <img src="./photo5.avif" alt="Pizza">
+            <img src="./photo7.avif" alt="Restaurant interior">
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+        <div class="section-heading">
+            <p class="small-title">WE WOULD LOVE TO SEE YOU</p>
+            <h2>Get In Touch</h2>
+            <p>Come and enjoy a beautiful Italian dining experience.</p>
+        </div>
+
+        <div class="contact-details">
+            <div>
+                <span>ADDRESS</span>
+                <p>Your Restaurant Address</p>
+            </div>
+
+            <div>
+                <span>PHONE</span>
+                <p>+20 100 000 0000</p>
+            </div>
+
+            <div>
+                <span>OPENING HOURS</span>
+                <p>Every Day | 12 PM - 11 PM</p>
+            </div>
+        </div>
+
+        <a href="mailto:hello@bellatavola.com" class="main-btn">CONTACT US</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="footer-logo">BELLA TAVOLA</a>
+        <p>Authentic Italian Taste. Beautiful Moments.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">© 2026 BELLA TAVOLA. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
